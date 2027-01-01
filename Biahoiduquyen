@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bia hơi Dư Quyên</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #1b1612;
+      color: #f6efe6;
+      line-height: 1.6;
+    }
+    header {
+      background: #d97706;
+      color: #1b1612;
+      padding: 36px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    .card {
+      background: #2a221c;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin-top: 0;
+      color: #fbbf24;
+      font-size: 1.25rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+    footer {
+      text-align: center;
+      padding: 24px 16px;
+      color: #cbbba8;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bia hơi Dư Quyên</h1>
+    <p>Bia tươi mát lạnh • Mồi bén • Tiếp khách thân tình</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Thực đơn nổi bật</h2>
+      <ul>
+        <li>Bia hơi tươi rót lạnh</li>
+        <li>Lạc rang húng lìu / Đậu phụ tẩm hành</li>
+        <li>Nem chua / Chả sụn / Nem rán</li>
+        <li>Gà nướng / Chân gà hấp sả ớt</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Giờ mở cửa &amp; Liên hệ</h2>
+      <p>Mở cửa: 10:00 – 23:00 hằng ngày</p>
+      <p>Đặt bàn: Vui lòng cập nhật số điện thoại và địa chỉ quán tại đây.</p>
+    </section>
+  </main>
+
+  <footer>
+    © Bia hơi Dư Quyên
+  </footer>
+</body>
+</html>
